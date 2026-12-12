@@ -132,6 +132,10 @@ plugin_manager install_bundle { "target": "link:~/path/to/hammer-for-deepseek" }
 
 The Host half only accepts loopback origins, only `POST` + `application/json`, and makes no outbound network calls. `host-state.json` is runtime diagnostics, not source.
 
+## Keywords
+
+`deepseek` · `deepseek-harness` · `dsh` · `dsh-plugin` · `cordis` · `web-widget` · `javascript` · `chat-ui` · `小锤子` · `hammer`
+
 ## License
 
 [MIT](LICENSE)
