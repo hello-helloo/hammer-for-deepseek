@@ -9,6 +9,11 @@
   <sub>A little hammer under the composer — every whack reaches the running session.</sub>
 </p>
 
+> [!IMPORTANT]
+> **非官方项目**：本项目由社区维护，与 DeepSeek / DeepSeek Harness 官方无关，也未获其背书或支持。
+>
+> **Unofficial project**: community-maintained, not affiliated with, endorsed by, or supported by DeepSeek or the DeepSeek Harness team.
+
 ---
 
 输入框下方（`conversation.composer.dock`）多出一个小锤子。不开心的时候敲它：
