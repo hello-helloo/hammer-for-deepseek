@@ -1,0 +1,7 @@
+# The hammer bundle: one Host row (delivers the whack) plus its Client half (draws it).
+# Optional config on this row:
+#   mode: nudge   -> the whack arrives as a real user message and DeepSeek answers it (default)
+#   mode: quiet   -> the whack only joins the next step's context, no extra reply
+- insert:
+    - id: hammer-for-deepseek
+      name: hammer-for-deepseek

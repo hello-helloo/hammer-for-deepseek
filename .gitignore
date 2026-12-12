@@ -1,0 +1,17 @@
+# Runtime state written by the Host half on every whack — never commit it.
+host-state.json
+
+# Local publishing credential, never commit it.
+.token
+
+# Node / packaging noise.
+node_modules/
+package-lock.json
+pnpm-lock.yaml
+*.log
+
+# Editor and OS noise.
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
