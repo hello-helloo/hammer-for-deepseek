@@ -27,10 +27,10 @@
 
 ## 安装
 
-插件通过 DSH 的 `plugin_manager` 安装。先把仓库放到本地任意目录，再把**绝对路径**交给它：
+插件通过 DSH 的 `plugin_manager` 安装。先把仓库放到本地任意目录，再把**绝对路径**交给它（下面用 `~/path/to/...` 占位，换成你自己机器上的真实路径；Windows 就是 `%USERPROFILE%\hammer-for-deepseek` 这种绝对路径）：
 
 ```text
-plugin_manager  install_bundle  { "target": "link:C:\\path\\to\\hammer-for-deepseek" }
+plugin_manager  install_bundle  { "target": "link:~/path/to/hammer-for-deepseek" }
 ```
 
 装好后：
@@ -124,10 +124,10 @@ plugin_manager  remove_bundle  { "target": "hammer-for-deepseek" }
 
 **hammer-for-deepseek** puts a tiny hammer under the DSH composer. Click it when you are unhappy with the answer: the page quakes, the hammer swings, and the whack is delivered into the running session as a user message, so the model knows it is being whacked and answers it. Hits within 1.8 s merge into one batch, the hammer accumulates damage at 20 / 50 / 100 hits, and `/hammer [n|diag]` does the same from the keyboard.
 
-Install by pointing DSH's `plugin_manager` at this folder:
+Install by pointing DSH's `plugin_manager` at this folder (replace the `~/path/to/...` placeholder with the absolute path on your machine; on Windows that is something like `%USERPROFILE%\hammer-for-deepseek`):
 
 ```text
-plugin_manager install_bundle { "target": "link:C:\\path\\to\\hammer-for-deepseek" }
+plugin_manager install_bundle { "target": "link:~/path/to/hammer-for-deepseek" }
 ```
 
 The Host half only accepts loopback origins, only `POST` + `application/json`, and makes no outbound network calls. `host-state.json` is runtime diagnostics, not source.
